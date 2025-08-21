@@ -27,3 +27,4 @@ Here, you can find links to the resources we mention in our monthly discussions.
 - [Cognitive accessibility guidance — W3C](https://www.w3.org/WAI/cognitive/)
 - [How to Meet WCAG (Quick Reference) — W3C](https://www.w3.org/WAI/WCAG22/quickref/)
 - [Video captions — W3C](https://www.w3.org/WAI/perspective-videos/captions/) (example of captions, with preferences options in Able Player media player settings)
+- [What is Deaf Culture? — Deaf Aotearoa](https://www.deaf.org.nz/resource/fact-sheet-what-is-deaf-culture/)
