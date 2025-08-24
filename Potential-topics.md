@@ -1,0 +1,2 @@
+- Persuasion and behaviour change
+    - Some notes from Steve: [Behaviour change](https://human-centred.nz/2025/08/23/behaviour-change/)
