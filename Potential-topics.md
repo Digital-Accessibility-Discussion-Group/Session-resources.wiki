@@ -1,11 +1,14 @@
 - Persuasion and behaviour change
-    - Some notes from Steve: [Behaviour change](https://human-centred.nz/2025/08/23/behaviour-change/)
+    - [Behaviour change](https://human-centred.nz/2025/08/23/behaviour-change/)
 - Testing with a screen reader
-    - Some of Steve's notes:
-        - [The two modes of Screen Readers](https://human-centred.nz/2022/02/10/the-two-modes-of-screen-readers/)
-        - [Resolving variations between screen readers](https://human-centred.nz/2025/04/21/resolving-variations-between-screen-readers/)
-        - [Sounds like a good idea: how to get started testing with a screen reader](https://human-centred.nz/2022/10/15/sounds-like-a-good-idea/)
-        - [Testing with screen readers (updated to include mobile Screen Reader instructions)](https://human-centred.nz/2021/07/31/testing-with-screen-readers/)
-        - [Testing with a screen reader (QE / AC edition)](https://human-centred.nz/2022/10/14/testing-with-a-screen-reader/)
-        - [Screen reader testing for a Design System](https://human-centred.nz/2025/07/06/screen-reader-testing-for-a-design-system/); 
-
+    - [The two modes of Screen Readers](https://human-centred.nz/2022/02/10/the-two-modes-of-screen-readers/)
+    - [Resolving variations between screen readers](https://human-centred.nz/2025/04/21/resolving-variations-between-screen-readers/)
+    - [Sounds like a good idea: how to get started testing with a screen reader](https://human-centred.nz/2022/10/15/sounds-like-a-good-idea/)
+    - [Testing with screen readers (updated to include mobile Screen Reader instructions)](https://human-centred.nz/2021/07/31/testing-with-screen-readers/)
+    - [Testing with a screen reader (QE / AC edition)](https://human-centred.nz/2022/10/14/testing-with-a-screen-reader/)
+    - [Screen reader testing for a Design System](https://human-centred.nz/2025/07/06/screen-reader-testing-for-a-design-system/)
+- Reliable resources. Where are good places to look for answers?
+    - [Accessibility resources](https://human-centred.nz/2022/02/04/accessibility-resources/): sites, blogs, newsletters, training, conferences
+- Feedback
+    - [Feedback](https://human-centred.nz/feedback/)
+    - [The Crit Stick: High Quality Feedback](https://human-centred.nz/2024/01/24/the-crit-stick-high-quality-feedback/)
