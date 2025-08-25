@@ -12,3 +12,4 @@
 - Feedback
     - [Feedback](https://human-centred.nz/feedback/)
     - [The Crit Stick: High Quality Feedback](https://human-centred.nz/2024/01/24/the-crit-stick-high-quality-feedback/)
+- AI and Accessibility
