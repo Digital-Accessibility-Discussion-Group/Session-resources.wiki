@@ -13,3 +13,6 @@
     - [Feedback](https://human-centred.nz/feedback/)
     - [The Crit Stick: High Quality Feedback](https://human-centred.nz/2024/01/24/the-crit-stick-high-quality-feedback/)
 - AI and Accessibility
+- "But BigFamousCo does it, so it must be accessible"
+    - How that is not too often true
+    - It's at least worth checking it before using it
