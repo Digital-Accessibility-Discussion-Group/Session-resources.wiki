@@ -2,6 +2,13 @@ Welcome to the Session Resources wiki!
 
 Here, you can find links to the resources we mention in our monthly discussions.
 
+## September 2025
+
+- [Behaviour change](https://human-centred.nz/2025/08/23/behaviour-change/). We covered [Atomic Habits](https://human-centred.nz/2025/08/23/behaviour-change/#atomic-habits), but didn't have time for [Tiny Habits](https://human-centred.nz/2025/08/23/behaviour-change/#tiny-habits) and [Switch](https://human-centred.nz/2025/08/23/behaviour-change/#switch).
+- Measurement and numbers and "How many disabled users do we have?"
+    - [Do we have any metrics to justify that?](https://human-centred.nz/2023/05/25/do-we-have-metrics-to-justify-that/)
+- The importance of accessibility in procurement
+
 ## August 2025
 **General discussion:**
 
