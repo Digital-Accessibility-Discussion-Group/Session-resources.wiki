@@ -8,6 +8,8 @@ Here, you can find links to the resources we mention in our monthly discussions.
 - Measurement and numbers and "How many disabled users do we have?"
     - [Do we have any metrics to justify that?](https://human-centred.nz/2023/05/25/do-we-have-metrics-to-justify-that/)
 - The importance of accessibility in procurement
+- Burnout
+    - [The Accessibility to Burnout Pipeline (video, 27m)](https://www.youtube.com/watch?v=dSDgHbnNc6M)
 
 ## August 2025
 **General discussion:**
