@@ -1,5 +1,7 @@
-- Persuasion and behaviour change
-    - [Behaviour change](https://human-centred.nz/2025/08/23/behaviour-change/)
+- Headings
+    - An explanation of the three most common ways that headings go wonky: text that should be a heading; text that should not be a heading; headings that don't reflect the content structure. And how to fix it!
+- ~~Persuasion and behaviour change~~
+    - ~~[Behaviour change](https://human-centred.nz/2025/08/23/behaviour-change/)~~
 - Testing with a screen reader
     - [The two modes of Screen Readers](https://human-centred.nz/2022/02/10/the-two-modes-of-screen-readers/)
     - [Resolving variations between screen readers](https://human-centred.nz/2025/04/21/resolving-variations-between-screen-readers/)
