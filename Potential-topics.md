@@ -1,5 +1,8 @@
 - Headings
     - An explanation of the three most common ways that headings go wonky: text that should be a heading; text that should not be a heading; headings that don't reflect the content structure. And how to fix it!
+    - **No headings at all on the page.** There's probably some text that should be a heading.
+    - **`<h1>` shenanigans: no `<h1>` element, or multiple `<h1>` elements.** Just one `<h1>` element, please! It should describe the topic or purpose of page.
+    - **Skipped heading levels**, for example: jumping from an `<h2>` element to an `<h4>` element. Keep the nesting and order correct: `<h3>` elements for subsections of a section with an `<h2>` heading.
 - ~~Persuasion and behaviour change~~
     - ~~[Behaviour change](https://human-centred.nz/2025/08/23/behaviour-change/)~~
 - Testing with a screen reader
