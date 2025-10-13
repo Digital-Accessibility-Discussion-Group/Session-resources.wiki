@@ -1,10 +1,33 @@
+## Planned
+
+- October 2025: Burnout
+    - Some books with good ideas: Antifragile; Four Thousand Weeks; Slow Productivity; It Doesn’t Have To Be Crazy At Work; Deep Work; Digital Minimalism
+    - Some things from SB
+        - Personal
+            - Large time blocks of single focus
+                - Start with pomodoros
+            - Rituals and routines to aid focus
+            - Limit Work In Progress
+                - Reduce the number of appointments on your calendar
+                - Reduce the number of tasks you schedule
+                - Pull Instead of Push
+            - Focus on what’s done, not just to do
+            - Understand how the work ties into strategic goals
+        - Organisational
+            - Crab claw: we need both big and small solutions
+            - Limit Work In Progress
+            - Avoid known bads instead of looking for unknown goods
+            - Retrospectives are the best thing you can do to improve
+            - Focus on what’s done, not just to do
+            - Make things better by subtraction rather than addition
+
+## Options
+
 - Headings
     - An explanation of the three most common ways that headings go wonky: text that should be a heading; text that should not be a heading; headings that don't reflect the content structure. And how to fix it!
     - **No headings at all on the page.** There's probably some text that should be a heading.
     - **`<h1>` shenanigans: no `<h1>` element, or multiple `<h1>` elements.** Just one `<h1>` element, please! It should describe the topic or purpose of page.
     - **Skipped heading levels**, for example: jumping from an `<h2>` element to an `<h4>` element. Keep the nesting and order correct: `<h3>` elements for subsections of a section with an `<h2>` heading.
-- ~~Persuasion and behaviour change~~
-    - ~~[Behaviour change](https://human-centred.nz/2025/08/23/behaviour-change/)~~
 - Testing with a screen reader
     - [The two modes of Screen Readers](https://human-centred.nz/2022/02/10/the-two-modes-of-screen-readers/)
     - [Resolving variations between screen readers](https://human-centred.nz/2025/04/21/resolving-variations-between-screen-readers/)
@@ -21,3 +44,8 @@
 - "But BigFamousCo does it, so it must be accessible"
     - How that is not too often true
     - It's at least worth checking it before using it
+
+## Done
+
+- Persuasion and behaviour change
+    - [Behaviour change](https://human-centred.nz/2025/08/23/behaviour-change/)
