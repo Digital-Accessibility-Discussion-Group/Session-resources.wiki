@@ -1,6 +1,10 @@
 Welcome to the Session Resources wiki!
 
-Here, you can find links to the resources we mention in our monthly discussions.
+Here, you can find links to the resources related to our monthly discussions.
+
+## October 2025
+
+- [Understanding burnout in accessibility work — Web Accessibility in Mind Conference](https://www.youtube.com/watch?v=ppkuweHxUHc&list=PLrp9fl7pgGCFIwYSXdZiyppj2l0fdvcb_&index=7) (research-based presentation that's free to watch)
 
 ## September 2025
 
