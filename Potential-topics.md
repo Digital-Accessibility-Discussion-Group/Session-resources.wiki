@@ -1,5 +1,11 @@
 ## Planned
 
+2026
+- April 2026: AI and accessibility
+   - Experimenting with AI to create alternate formats (presentation by [ShuRun Yap](https://www.linkedin.com/in/shurun-yap/?originalSubdomain=nz), Whaikaha)
+
+2025
+- November 2025:
 - October 2025: Burnout
     - Some books with good ideas: Antifragile; Four Thousand Weeks; Slow Productivity; It Doesn’t Have To Be Crazy At Work; Deep Work; Digital Minimalism
     - Some things from SB
