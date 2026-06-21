@@ -5,6 +5,7 @@
 - May 2026: [Screen reader testing workshop](https://human-centred.nz/2026/05/25/screen-reader-testing-workshop/)
 - April 2026: AI and accessibility
    - Experimenting with AI to create alternate formats (presentation by [ShuRun Yap](https://www.linkedin.com/in/shurun-yap/), Whaikaha)
+- May 2026: Introduction to testing with a screen reader
 
 ### 2025
 
