@@ -37,20 +37,10 @@
 
 ## Options
 
-- Watch (and talk) party
-    - Pick a recent (short?) talk and watch it in slices
-    - Watch a chapter, stop to discuss, repeat
-- Accessibility Acceptance Criteria
-    - Sam, a colleague of Steve's did a big bit of work on this recently, and already has a short presentation ready
-- Accessibility Annotations Casebook / Pludy (a.k.a. Case study / Playbook mashup)
-    - Steve could do a mashup of a case study and playbook from a recent Figma Accessibility annotations project he did: making an annotations kit and a guide
-    - Might be able to convince a colleague (Sam or Claire) to dial in to give a talk
-- Comboboxes and three of the most common WCAG SC failures we see
-    - Steve has notes: [Comboboxes and keeping it simple](https://human-centred.nz/2025/08/29/comboboxes/)
-    - The SC are: 1.3.1 Info and Relationships (things conveyed through presentation must be conveyed programmatically); 2.4.3 Focus Order (focus order is logical and expected, following standard patterns); 4.1.2 Name, Role, Value (components have the required names, roles, values, and states).
-- Forms and errors
-    - Steve has some notes at [Form and error guidelines](https://human-centred.nz/2024/06/18/form-and-error-guidelines/)
-    - Could be nice to narrow it down: "Something went wrong" - just focus on error handling and error messages
+- Reliable resources. Where are good places to look for answers?
+    - [Accessibility resources](https://human-centred.nz/2022/02/04/accessibility-resources/): sites, blogs, newsletters, training, conferences
+    - Make a more detailed version of this and keep it on DADG GitHub: a one-liner describing it; a one-liner "good for"
+    - Update it in the session. Maybe "added by" column/metadata?
 - Classifying and severity-fying accessibility issues
     - Is this a WCAG issue or ("just") Best Practice?
     - What's the [Severity](https://human-centred.nz/2022/12/06/accessibility-audit-severity-examples/)? Low, Medium, High, Critical?
@@ -58,15 +48,25 @@
          - A big part: trust (and no crying wolf). The people receiving the issue have to be able to trust that we'll only say WCAG when it really is, that we'll only say High when it really is.
         - Another one: prioritisation.
     - What else is important? Issue and fix complexity. But/and we can't always know that, but the fixing team can.
+- Accessibility Acceptance Criteria
+    - Sam, a colleague of Steve's did a big bit of work on this recently, and already has a short presentation ready
+- Accessibility Annotations Casebook / Pludy (a.k.a. Case study / Playbook mashup)
+    - Steve could do a mashup of a case study and playbook from a recent Figma Accessibility annotations project he did: making an annotations kit and a guide
+- Watch (and talk) party
+    - Pick a recent (short?) talk and watch it in slices
+    - Watch a chapter, stop to discuss, repeat
+    - Might be able to convince a colleague (Sam or Claire) to dial in to give a talk
+- Comboboxes and three of the most common WCAG SC failures we see
+    - Steve has notes: [Comboboxes and keeping it simple](https://human-centred.nz/2025/08/29/comboboxes/)
+    - The SC are: 1.3.1 Info and Relationships (things conveyed through presentation must be conveyed programmatically); 2.4.3 Focus Order (focus order is logical and expected, following standard patterns); 4.1.2 Name, Role, Value (components have the required names, roles, values, and states).
+- Forms and errors
+    - Steve has some notes at [Form and error guidelines](https://human-centred.nz/2024/06/18/form-and-error-guidelines/)
+    - Could be nice to narrow it down: "Something went wrong" - just focus on error handling and error messages
 - "What key does what?" Standard keyboard interactions across UI elements.
     - Possibly an interactive session again.
 - Sort of book review: "Against Technoableism"
     - Steve has some notes: [My notes on "Against Technoableism"](https://human-centred.nz/2024/07/20/my-notes-on-against-technoableism/)
     - Won't be new or news to attendees, but could be helpful to remind them about how the wider world tends to think.
-- Reliable resources. Where are good places to look for answers?
-    - [Accessibility resources](https://human-centred.nz/2022/02/04/accessibility-resources/): sites, blogs, newsletters, training, conferences
-    - Make a more detailed version of this and keep it on DADG GitHub: a one-liner describing it; a one-liner "good for"
-    - Update it in the session. Maybe "added by" column/metadata?
 - Feedback
     - [Feedback](https://human-centred.nz/feedback/)
     - [The Crit Stick: High Quality Feedback](https://human-centred.nz/2024/01/24/the-crit-stick-high-quality-feedback/)
