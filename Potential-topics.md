@@ -2,6 +2,8 @@
 
 ### 2026
 
+- July 2026: [Severity and WCAG vs best practice](https://human-centred.nz/2026/07/08/wcag-best-practice-and-severity/)
+- June 2026: General discussion
 - May 2026: [Screen reader testing workshop](https://human-centred.nz/2026/05/25/screen-reader-testing-workshop/)
 - April 2026: AI and accessibility
    - Experimenting with AI to create alternate formats (presentation by [ShuRun Yap](https://www.linkedin.com/in/shurun-yap/), Whaikaha)
@@ -37,6 +39,7 @@
 
 ## Options
 
+- Champions Networks (h/t Maggie)
 - Reliable resources. Where are good places to look for answers?
     - [Accessibility resources](https://human-centred.nz/2022/02/04/accessibility-resources/): sites, blogs, newsletters, training, conferences
     - Make a more detailed version of this and keep it on DADG GitHub: a one-liner describing it; a one-liner "good for"
