@@ -2,6 +2,16 @@
 
 ### 2026
 
+- November 2026: reflecting on the year
+    - **A few minutes for each, doled out one a time**
+        - Something good from this week
+        - Something good from this month, November
+        - Something good from earlier this year (What are some big projects that you've worked? What's been the big themes of the year?)
+    - **Impact**
+        - What would have happened if you weren't there?
+        - What would have happened if you had done nothing?
+        - What would have been the impact on your users? Colleagues? Yourself?
+    - What's worked well, what's been challenging, and where could you use some support?
 - July 2026: [Severity and WCAG vs best practice](https://human-centred.nz/2026/07/08/wcag-best-practice-and-severity/)
 - June 2026: General discussion
 - May 2026: [Screen reader testing workshop](https://human-centred.nz/2026/05/25/screen-reader-testing-workshop/)
